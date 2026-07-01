@@ -1,7 +1,17 @@
 {
-    "enabled": true,
-    "type": "banner",
-    "width": 728,
-    "height": 90,
-    "html": "<script>atOptions = {'key':'1f613ca2de3b014ec84b0f70c6a63402','format':'iframe','height':90,'width':728,'params':{}};</script><script src='https://www.highperformanceformat.com/1f613ca2de1/invoke.js'></script>"
+  "enabled": true,
+  "type": "banner",
+  "width": 728,
+  "height": 90,
+  "refresh_hours": 24,
+  "key": "1f613ca2de3b014ec84b0f70c6a63402",
+  "script_url": "https://www.highperformanceformat.com/1f613ca2de3b014ec84b0f70c6a63402/invoke.js",
+  "click_url": "https://www.highperformanceformat.com/1f613ca2de3b014ec84b0f70c6a63402/invoke.js",
+  "label": "Sponsored",
+  "headline": "Stay Secure. Stay Private.",
+  "subheadline": "Fast. Reliable. Unlimited.",
+  "brand": "CrystalClear Partner",
+  "cta": "GET 75% OFF",
+  "fine_print": "Limited Time Offer",
+  "html": "<script>atOptions = {'key':'1f613ca2de3b014ec84b0f70c6a63402','format':'iframe','height':90,'width':728,'params':{}};</script><script src='https://www.highperformanceformat.com/1f613ca2de3b014ec84b0f70c6a63402/invoke.js'></script>"
 }
